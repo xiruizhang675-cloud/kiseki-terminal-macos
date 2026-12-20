@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-66f0ff?style=flat-square" alt="License: MIT" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="License: MITNC-1.0" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS-ff82b8?style=flat-square" alt="macOS" />
   <img src="https://img.shields.io/badge/Terminal-Ghostty_1.2%2B-7aa2f7?style=flat-square" alt="Ghostty 1.2+" />
   <img src="https://img.shields.io/badge/Shell-Zsh_%2B_Oh_My_Zsh-b48efe?style=flat-square" alt="Zsh + Oh My Zsh" />
@@ -100,6 +100,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xiruizhang675-cloud/kise
 
 ## Credits & License / 致谢与许可
 
-- 原项目与全部二次元壁纸、16 色方案、Oh My Posh 提示符、Fastfetch 像素徽章及 HLSL CRT 着色器设计源自 **[nerv-base/kiseki-terminal](https://github.com/nerv-base/kiseki-terminal)**（MIT License）。
+- 原项目与全部二次元壁纸、16 色方案、Oh My Posh 提示符、Fastfetch 像素徽章及 HLSL CRT 着色器设计源自 **[nerv-base/kiseki-terminal](https://github.com/nerv-base/kiseki-terminal)**（上游原素材与设计保留 [MIT License](./LICENSE-UPSTREAM-MIT)）。
 - 字体与工具：[Maple Mono NF CN](https://github.com/subframe7536/maple-font) · [Departure Mono](https://github.com/rektdeckard/departure-mono) · [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) · [Ghostty](https://ghostty.org) · [Oh My Posh](https://ohmyposh.dev) · [Fastfetch](https://github.com/fastfetch-cli/fastfetch) · [eza](https://github.com/eza-community/eza) · [bat](https://github.com/sharkdp/bat)
-- 本仓库延续原项目的 **MIT License**，详见 [LICENSE](./LICENSE)。
+- 本仓库的 macOS 移植代码、GLSL CRT 着色器、安装卸载脚本与原创修改采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**；源自原项目 `nerv-base/kiseki-terminal` 的素材与设计保留其原 [MIT License](./LICENSE-UPSTREAM-MIT)。
